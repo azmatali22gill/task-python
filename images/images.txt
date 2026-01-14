@@ -1,0 +1,9 @@
+file '/home/ubuntu/image-video-genreter/images/animail1.jpg'
+duration 10.0
+file '/home/ubuntu/image-video-genreter/images/animal2.jpg'
+duration 10.0
+file '/home/ubuntu/image-video-genreter/images/animal3.jpg'
+duration 10.0
+file '/home/ubuntu/image-video-genreter/images/animal4.jpg'
+duration 10.0
+file '/home/ubuntu/image-video-genreter/images/animal4.jpg'
